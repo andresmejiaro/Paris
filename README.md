@@ -39,3 +39,7 @@ Los documentos de preparación contienen spoilers. En **puntos buenos**, reserva
 ## Documentación operativa
 
 El [índice de rutas](routes/README.md) enlaza fichas, guiones, navegación, operaciones y trazas. Los archivos específicos de cada ruta gobiernan su ejecución; el [catálogo de entrega](routes/navigation/portfolio.delivery.json) registra la producción base y no constituye una revisión audiovisual de todo el repertorio.
+
+## Madrid
+
+[Madrid y sus aguas desaparecidas](routes/madrid-aguas-desaparecidas/README.md) aplica el método de París a un paseo de tres horas por el norte de Madrid, con trazas de día y de tarde.
